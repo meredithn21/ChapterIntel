@@ -1,0 +1,105 @@
+{
+  "snapshotDate": "2026-11-01",
+  "chapters": [
+    {
+      "chapterId": "buffalo",
+      "allNarrativeContent": "synthetic",
+      "namedLeadership": "synthetic replacement for unverified inventory",
+      "newsletters": "synthetic replacement inventory",
+      "reports": "supplied periods; synthetic contents",
+      "eventDates": "supplied exact dates",
+      "reviewLimitations": "Leadership and newsletter inventories unverified",
+      "welcomeAuthorNote": null
+    },
+    {
+      "chapterId": "colorado-springs",
+      "allNarrativeContent": "synthetic",
+      "namedLeadership": "no named listing",
+      "newsletters": "synthetic replacement inventory",
+      "reports": "no reports listed retained",
+      "eventDates": "no upcoming listings retained",
+      "reviewLimitations": "Source example/test content and inaccessible pages; sparse replacement newsletters",
+      "welcomeAuthorNote": "Synthetic secretary byline; not a named leadership roster record"
+    },
+    {
+      "chapterId": "wichita",
+      "allNarrativeContent": "synthetic",
+      "namedLeadership": "synthetic identities preserving supplied count",
+      "newsletters": "synthetic replacement inventory",
+      "reports": "supplied periods; synthetic contents",
+      "eventDates": "supplied exact dates",
+      "reviewLimitations": "Observed minimum of twelve; complete source leadership and newsletter inventory unverified",
+      "welcomeAuthorNote": null
+    },
+    {
+      "chapterId": "northern-vermont",
+      "allNarrativeContent": "synthetic",
+      "namedLeadership": "synthetic identities preserving supplied count",
+      "newsletters": "no issues listed retained",
+      "reports": "no reports listed retained",
+      "eventDates": "supplied exact dates",
+      "reviewLimitations": null,
+      "welcomeAuthorNote": null
+    },
+    {
+      "chapterId": "newark",
+      "allNarrativeContent": "synthetic",
+      "namedLeadership": "synthetic identities preserving supplied count",
+      "newsletters": "synthetic replacement inventory",
+      "reports": "supplied periods; synthetic contents",
+      "eventDates": "supplied exact dates",
+      "reviewLimitations": "Newsletter inventory unverified",
+      "welcomeAuthorNote": null
+    },
+    {
+      "chapterId": "greater-rochester",
+      "allNarrativeContent": "synthetic",
+      "namedLeadership": "synthetic replacement for unverified inventory",
+      "newsletters": "synthetic replacement inventory",
+      "reports": "synthetic replacement inventory",
+      "eventDates": "supplied exact dates",
+      "reviewLimitations": "Leadership, newsletter and report inventories unverified",
+      "welcomeAuthorNote": null
+    },
+    {
+      "chapterId": "madison",
+      "allNarrativeContent": "synthetic",
+      "namedLeadership": "synthetic identities preserving supplied count",
+      "newsletters": "supplied fiscal-quarter labels; synthetic contents",
+      "reports": "supplied periods; synthetic contents",
+      "eventDates": "no upcoming listings retained",
+      "reviewLimitations": null,
+      "welcomeAuthorNote": null
+    },
+    {
+      "chapterId": "north-dakota",
+      "allNarrativeContent": "synthetic",
+      "namedLeadership": "synthetic identities preserving supplied count",
+      "newsletters": "no issues listed retained",
+      "reports": "no reports listed retained",
+      "eventDates": "unverified external calendar; no dated records synthesized",
+      "reviewLimitations": "Provisional Norfolk-to-North-Dakota mapping; dates unknown, not proof of inactivity",
+      "welcomeAuthorNote": null
+    },
+    {
+      "chapterId": "virginia-commonwealth",
+      "allNarrativeContent": "synthetic",
+      "namedLeadership": "no named listing",
+      "newsletters": "synthetic replacement inventory",
+      "reports": "synthesis decision: none listed for unverified inventory",
+      "eventDates": "supplied exact dates",
+      "reviewLimitations": "Newsletter and report inventories unverified",
+      "welcomeAuthorNote": "Synthetic secretary byline; not a named leadership roster record"
+    },
+    {
+      "chapterId": "duluth",
+      "allNarrativeContent": "synthetic",
+      "namedLeadership": "synthetic identities preserving supplied count",
+      "newsletters": "synthetic replacement inventory",
+      "reports": "synthetic replacement inventory",
+      "eventDates": "supplied exact dates",
+      "reviewLimitations": "Newsletter and report inventories unverified",
+      "welcomeAuthorNote": null
+    }
+  ]
+}

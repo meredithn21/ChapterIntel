@@ -1,0 +1,13 @@
+# Data dictionary
+
+`chapters.json` is the analysis-ready export and the production data source. `snapshotDate` is fixed at 2026-11-01. Each chapter has a stable kebab-case `id` and display `name`.
+
+- `namedLeaders`: synthetic named people, each with stable ID, name, role and `named_synthetic` status. Count only this array for named leadership.
+- `unnamedPlaceholders`: separately recorded roles whose names/details are missing. These are not named people.
+- `vacancies`: separately recorded open roles. These are not named people.
+- `welcomeAuthor`: fictional president or secretary byline. `listedLeader=false` distinguishes an illustrative author from a published leadership roster.
+- `events`: supplied ISO calendar dates with synthetic titles, local times, formats, locations and descriptions. No date shifting. `eventListingState=dates-not-listed` preserves unknown dates; `none-listed` means no current website listings, not proven inactivity.
+- `newsletters`: stable ID, chapter title, exact `periodLabel`, `periodType`, nullable `publicationDate`, synthetic content. Monthly publication dates are synthetic first-of-month editorial dates. Fiscal-quarter dates are null because no fiscal calendar was supplied.
+- `reports`: stable ID, title, exact period label/type and synthetic summary. Fiscal/reporting periods and calendar years are separate records. No inferred missing years.
+
+Empty arrays mean no records published in this synthetic site, interpreted with `provenance.json`; they do not universally establish a verified source count of zero. Provenance records distinguish supplied facts, replacement inventories, unknowns and review limitations. All names, bylines and prose are synthetic, including identities attached to supplied counts. No health score exists.
