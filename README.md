@@ -25,3 +25,7 @@ Search filters chapter names. Chapter navigation scrolls to sections. Archive bu
 ## GitHub and Vercel
 
 Intended repository: https://github.com/meredithn21/ChapterIntel . No existing repository was configured in the starting workspace. Push only reviewed source, assets, lockfile and documentation; ignore dependency/build folders and credentials. Import the repository in Vercel using Next.js with the repository root as project root (or configure `icaa-site` if integrated as a subfolder into an existing repository). Run production checks before `vercel --prod`. Verify all routes after deployment. Authentication and the intended Vercel account/project must be established before publishing; do not infer a team or project.
+
+## Production deployment
+
+Live site: https://chapterintel.vercel.app . Vercel project: `meredith4/chapterintel`. Production deployment was uploaded with the Vercel CLI and verified on all eleven routes, including direct chapter loads, production assets, footer and a live event dialog. The automatic GitHub repository connection failed in Vercel; future pushes do not automatically publish until repository access is connected. Use `npx vercel --prod --scope meredith4` from this checkout for manual deployments. Local `.vercel/` identity is ignored.
