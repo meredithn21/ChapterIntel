@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 104" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">ICAA ice cream scoop</title>
+  <desc id="desc">A rounded ice cream dome with three soft scalloped lobes, based on the bottom-row scoop reference.</desc>
+  <path
+    d="M 17 63
+       C 13 37, 32 13, 60 13
+       C 88 13, 107 37, 103 63
+       C 114 69, 116 82, 108 90
+       C 101 98, 86 98, 78 90
+       C 69 99, 51 99, 42 90
+       C 34 98, 19 98, 12 90
+       C 4 82, 6 69, 17 63 Z"
+    fill="var(--scoop-fill, none)"
+    stroke="var(--scoop-outline, #EF959D)"
+    stroke-width="1.8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

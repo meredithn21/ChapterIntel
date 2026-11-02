@@ -29,3 +29,7 @@ Intended repository: https://github.com/meredithn21/ChapterIntel . No existing r
 ## Production deployment
 
 Live site: https://chapterintel.vercel.app . Vercel project: `meredith4/chapterintel`. Production deployment was uploaded with the Vercel CLI and verified on all eleven routes, including direct chapter loads, production assets, footer and a live event dialog. The automatic GitHub repository connection failed in Vercel; future pushes do not automatically publish until repository access is connected. Use `npx vercel --prod --scope meredith4` from this checkout for manual deployments. Local `.vercel/` identity is ignored.
+
+
+## Approved visual identity
+The current approved references are in `design-reference/`: visible-I logo v3, brand board v4, and the chapter scoops with colored outlines. Primary colors are Celadon, Beige, Soft Apricot, Cotton Candy, Taupe Grey, and Vanilla Bean; secondary colors are Lavender Cream, Strawberry Cream, Pistachio, Peach Ice Cream, and Coffee Cream. Exact values are in `data/brand-palette.json`. Chapter scoops share one SVG contour in a 3–3–3–1 desktop grid, with coordinated colored outlines and taupe Fraunces names. Neighboring horizontal/vertical scoops have different fills. DM Sans is used for body text and controls.

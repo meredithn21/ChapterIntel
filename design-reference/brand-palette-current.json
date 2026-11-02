@@ -1,0 +1,29 @@
+{
+  "primary": {
+    "Celadon": "#B8D8BA",
+    "Beige": "#D9DBBC",
+    "Soft Apricot": "#FCDDBC",
+    "Cotton Candy": "#EF959D",
+    "Taupe Grey": "#69585F",
+    "Vanilla Bean": "#FFF8E7"
+  },
+  "secondary": {
+    "Lavender Cream": "#D8C9E8",
+    "Strawberry Cream": "#F4B8C5",
+    "Pistachio": "#D5E2BE",
+    "Peach Ice Cream": "#F8CDAF",
+    "Coffee Cream": "#DCC5B5"
+  },
+  "chapterScoops": {
+    "Buffalo": "Vanilla Bean",
+    "Colorado Springs": "Strawberry Cream",
+    "Duluth": "Pistachio",
+    "Greater Rochester": "Peach Ice Cream",
+    "Madison": "Coffee Cream",
+    "Newark": "Vanilla Bean",
+    "North Dakota": "Strawberry Cream",
+    "Northern Vermont": "Pistachio",
+    "Virginia Commonwealth": "Peach Ice Cream",
+    "Wichita": "Coffee Cream"
+  }
+}
