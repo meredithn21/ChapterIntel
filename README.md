@@ -20,7 +20,7 @@ Approved references are preserved in `design-reference/`. Production assets live
 
 ## Demonstration interactions
 
-Search filters chapter names. Chapter navigation scrolls to sections. Archive buttons expose all local records. Native accessible dialogs display synthetic events, newsletters and reports; Escape closes them and focus returns to the opener. No membership, authentication, contact, payment or registration service exists. Social icons are non-link placeholders. Exactly eleven content routes are defined, plus framework error handling.
+Search filters chapter names. Chapter navigation scrolls to sections. Archive buttons expose all local records. Native accessible dialogs display synthetic events, newsletters and reports; Escape closes them and focus returns to the opener. No membership, authentication, contact, payment or registration service exists. Social icons are non-link placeholders. Exactly eleven content routes are defined, plus four illustrative LinkedIn stub pages under `/social/`, plus framework error handling.
 
 ## GitHub and Vercel
 

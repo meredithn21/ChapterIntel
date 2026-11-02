@@ -53,3 +53,6 @@ nav a.active{border-bottom-color:var(--pink)}
   .scoop-directory{grid-template-columns:repeat(2,minmax(0,1fr))}
   .scoop-directory>.chapter-scoop:nth-child(n){grid-column:auto}
 }
+
+.leader .term{font-size:12px;opacity:.85}
+.chapter-contact{grid-column:1/-1;border-top:1px solid var(--border);padding-top:14px}.chapter-contact h3{font-size:19px}.chapter-contact p{display:flex;gap:22px;margin:6px 0 0;font-size:15px}.chapter-contact a{text-decoration:underline}
