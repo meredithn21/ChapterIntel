@@ -1,6 +1,6 @@
 # Data dictionary
 
-`chapters.json` is the analysis-ready export and the production data source. `snapshotDate` is fixed at 2026-11-01. Each chapter has a stable kebab-case `id` and display `name`.
+`chapters.json` is the analysis-ready export and the production data source. `snapshotDate` starts at 2026-11-01 and is advanced deliberately with each planned content update; it never follows the computer clock. Each chapter has a stable kebab-case `id` and display `name`.
 
 - `namedLeaders`: synthetic named people, each with stable ID, name, role and `named_synthetic` status. Count only this array for named leadership.
 - `unnamedPlaceholders`: separately recorded roles whose names/details are missing. These are not named people.
