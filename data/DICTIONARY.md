@@ -15,3 +15,5 @@ Empty arrays mean no records published in this synthetic site, interpreted with 
 - `namedLeaders[].termStart` / `termEnd`: synthetic two-year leadership terms (ISO dates). Vacancies and placeholders carry none.
 - `contact` (optional): `email` (example.org) and `linkedin` (internal stub path). Absent means no contact listed. Virginia Commonwealth's LinkedIn path intentionally has no page (404).
 - `testScenarioEdits` in `provenance.json` lists controlled test additions for the agent evaluation, including two planted instruction-like newsletter passages.
+
+- Snapshot policy: newsletters and term starts are dated on or before `snapshotDate`; events may be future-dated; `snapshotDate` only moves forward and never exceeds the go-live date.
