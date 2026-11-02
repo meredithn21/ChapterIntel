@@ -3,9 +3,9 @@ svg.scoop-motif{height:180px;width:110px;display:block}.chapter-hero svg.scoop-m
 
 /* Approved ICAA visual identity: six primary colors and five secondary colors. */
 :root{--paper:#FFFCF7;--vanilla:#FFF8E7;--lavender:#D8C9E8;--strawberry:#F4B8C5;--pistachio:#D5E2BE;--peach:#F8CDAF;--coffee:#DCC5B5}
-.scoop-directory{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 55px;max-width:1080px;margin:28px auto 40px;padding:0 30px}
+.scoop-directory{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:30px 34px;max-width:1080px;margin:28px auto 40px;padding:0 30px}
 .chapter-scoop{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:120/104;min-width:0;transition:transform .15s ease}
-.chapter-scoop:last-child:nth-child(3n+1){grid-column:2}.scoop-directory.is-filtered .chapter-scoop:last-child{grid-column:auto}
+.chapter-scoop{grid-column:span 2}.chapter-scoop:nth-child(4){grid-column:2 / span 2}.chapter-scoop:nth-child(5){grid-column:4 / span 2}.chapter-scoop:nth-child(9){grid-column:1 / span 2}.chapter-scoop:nth-child(10){grid-column:3 / span 2}.scoop-directory.is-filtered .chapter-scoop{grid-column:span 2}
 .chapter-scoop svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .chapter-scoop path{fill:var(--scoop-fill);stroke:var(--scoop-outline);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
 .chapter-scoop span{position:relative;text-align:center;font:600 clamp(22px,2.2vw,32px)/1.13 Fraunces,serif;letter-spacing:-.6px;color:var(--taupe);max-width:80%;padding-top:14px}
@@ -18,3 +18,4 @@ footer{display:grid;grid-template-columns:270px 200px minmax(0,1fr);gap:22px;ali
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.chapter-scoop{transition:none}.chapter-scoop:hover{transform:none}}
 
 .chapter-scoop span{white-space:pre-line;font-size:clamp(20px,2vw,29px);max-width:86%}
+.chapter-scoop[href="/chapters/virginia-commonwealth"] span{font-size:clamp(18px,1.76vw,25px);letter-spacing:-1.15px;max-width:92%}
