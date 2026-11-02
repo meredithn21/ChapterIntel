@@ -19,3 +19,37 @@ footer{display:grid;grid-template-columns:270px 200px minmax(0,1fr);gap:22px;ali
 
 .chapter-scoop span{white-space:pre-line;font-size:clamp(20px,2vw,29px);max-width:86%}
 .chapter-scoop[href="/chapters/virginia-commonwealth"] span{font-size:clamp(18px,1.76vw,25px);letter-spacing:-1.15px;max-width:92%}
+
+/* Final home-page alignment and closing invitation refinements. */
+nav a{display:inline-flex;align-items:center;min-height:35px;padding:8px 0 5px;border-bottom:3px solid transparent;line-height:1.2}
+nav a.active{border-bottom-color:var(--pink)}
+
+/* Explicit placement preserves the intended 3–2–3–2 rhythm, including a centered final pair. */
+.scoop-directory>.chapter-scoop:nth-child(1),.scoop-directory>.chapter-scoop:nth-child(6){grid-column:1 / span 2}
+.scoop-directory>.chapter-scoop:nth-child(2),.scoop-directory>.chapter-scoop:nth-child(7){grid-column:3 / span 2}
+.scoop-directory>.chapter-scoop:nth-child(3),.scoop-directory>.chapter-scoop:nth-child(8){grid-column:5 / span 2}
+.scoop-directory>.chapter-scoop:nth-child(4),.scoop-directory>.chapter-scoop:nth-child(9){grid-column:2 / span 2}
+.scoop-directory>.chapter-scoop:nth-child(5),.scoop-directory>.chapter-scoop:nth-child(10){grid-column:4 / span 2}
+.scoop-directory.is-filtered>.chapter-scoop:nth-child(n){grid-column:span 2}
+
+/* Keep Virginia at the shared label size while tailoring only Commonwealth on its second line. */
+.chapter-scoop[href="/chapters/virginia-commonwealth"] span::first-line{font-size:clamp(20px,2vw,29px);letter-spacing:-.6px}
+
+/* The closing panel is intentionally concise: icon, message, and action. */
+.connections>svg{display:none}
+.connections>div{display:flex;align-items:center;gap:19px}
+.connections>div>*{display:none}
+.connections>div::before{content:'';display:block;width:58px;height:82px;flex:0 0 58px;color:var(--taupe);background:url('/assets/single-scoop-cone.svg') center/contain no-repeat}
+.connections>div::after{content:'Scooping joy. Creating community.';font:600 clamp(27px,2.5vw,35px)/1.16 Fraunces,serif;letter-spacing:-.8px}
+.connections button svg{display:none}
+
+/* The two-sentence project note has deliberate visual separation. */
+.footer-disclaimer{font-size:0}
+.footer-disclaimer::before,.footer-disclaimer::after{display:block;font-size:16px;line-height:1.55}
+.footer-disclaimer::before{content:'ICAA and all chapters were synthesized for an educational project.'}
+.footer-disclaimer::after{content:"Please check out other real professional associations for their latest 'scoop'!"}
+
+@media(max-width:850px){
+  .scoop-directory{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .scoop-directory>.chapter-scoop:nth-child(n){grid-column:auto}
+}
