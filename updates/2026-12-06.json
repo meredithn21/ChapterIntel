@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-06",
+  "ops": [
+    {
+      "op": "addNewsletter",
+      "chapter": "newark",
+      "periodLabel": "December 2026",
+      "content": "In this edition of The Newark Scoop: planning the new year. For December 2026, our Newark editorial team shares a practical update on planning the new year. Outline one learning goal per quarter and match it to a chapter session. Our recap revisits a fictional peer discussion about service routines and the value of clear written guidance. Members are invited to contribute a short shop-floor lesson for the next issue. Next step: outline one question you would like fellow members to explore at a future roundtable."
+    },
+    {
+      "op": "addFeed",
+      "chapter": "wichita",
+      "items": [
+        {
+          "time": "9:00 a.m.",
+          "text": "Save the date: Wichita: Year-end gathering, Thu, Dec 17, 6:00 p.m."
+        },
+        {
+          "time": "2:20 p.m.",
+          "text": "Thank you to everyone who pitched in this month. You made it easy."
+        }
+      ]
+    },
+    {
+      "op": "addFeed",
+      "chapter": "duluth",
+      "items": [
+        {
+          "time": "12:10 p.m.",
+          "text": "Welcome Marisol Tran, our new Early Careers Coordinator!"
+        }
+      ]
+    },
+    {
+      "op": "addLeader",
+      "chapter": "duluth",
+      "name": "Marisol Tran",
+      "role": "Early Careers Coordinator",
+      "termStart": "2026-12-01",
+      "termEnd": "2028-06-30",
+      "fillsVacancy": "Early Careers Coordinator"
+    }
+  ]
+}

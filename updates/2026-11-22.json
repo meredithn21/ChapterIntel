@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-22",
+  "ops": [
+    {
+      "op": "setHolidayGreeting",
+      "chapter": "buffalo",
+      "text": "Happy Thanksgiving from the Buffalo chapter. We are grateful for every member who shares a tip, a taste and a seat at the table."
+    },
+    {
+      "op": "setHolidayGreeting",
+      "chapter": "greater-rochester",
+      "text": "Happy Thanksgiving, Greater Rochester. Wishing you a quiet holiday and a full table."
+    },
+    {
+      "op": "setHolidayGreeting",
+      "chapter": "wichita",
+      "text": "Happy Thanksgiving from all of us in Wichita. Thank you for a year of good conversations."
+    },
+    {
+      "op": "setHolidayGreeting",
+      "chapter": "duluth",
+      "text": "Happy Thanksgiving from Duluth. May your freezers be full and your weekend slow."
+    },
+    {
+      "op": "addFeed",
+      "chapter": "newark",
+      "items": [
+        {
+          "time": "10:00 a.m.",
+          "text": "Happy Thanksgiving from all of us at the Newark chapter! Enjoy the day with the people you love."
+        }
+      ]
+    },
+    {
+      "op": "addNewsletter",
+      "chapter": "virginia-commonwealth",
+      "periodLabel": "November 2026",
+      "content": "In this edition of The Virginia Commonwealth Scoop: a Thanksgiving note. For November 2026, our editorial team sends warm wishes for a happy Thanksgiving. Thank you for sharing your time and ideas with the chapter this year."
+    },
+    {
+      "op": "addNewsletter",
+      "chapter": "northern-vermont",
+      "periodLabel": "November 2026",
+      "content": "In this edition of The Northern Vermont Scoop: a Thanksgiving note. For November 2026, our editorial team wishes you a happy Thanksgiving. Our next session, \"Northern Vermont: Pricing the small batch,\" is Wednesday, Nov 25, at 5:30 p.m."
+    },
+    {
+      "op": "addNewsletter",
+      "chapter": "newark",
+      "periodLabel": "November 2026",
+      "content": "In this edition of The Newark Scoop: holiday inventory planning. For November 2026, our Newark editorial team shares a practical update on holiday inventory planning. Exchange approaches to ordering, storage and waste tracking before the busiest weeks. Our recap revisits a fictional peer discussion about service routines and the value of clear written guidance. Members are invited to contribute a short shop-floor lesson for the next issue. Next step: outline one question you would like fellow members to explore at a future roundtable."
+    },
+    {
+      "op": "addNewsletter",
+      "chapter": "duluth",
+      "periodLabel": "November 2026",
+      "content": "In this edition of The Duluth Scoop: counter conversations in the cold months. For November 2026, our Duluth editorial team shares a practical update on counter conversations in the cold months. Share ways to keep service warm and efficient when the weather keeps guests home. Our recap revisits a fictional peer discussion about service routines and the value of clear written guidance. Members are invited to contribute a short shop-floor lesson for the next issue. Next step: outline one question you would like fellow members to explore at a future roundtable."
+    },
+    {
+      "op": "addFeed",
+      "chapter": "duluth",
+      "items": [
+        {
+          "time": "9:25 a.m.",
+          "text": "Save the date: Duluth: Opening-day readiness, Wed, Dec 9."
+        },
+        {
+          "time": "3:05 p.m.",
+          "text": "Education Co-chair and Outreach Coordinator are still open. Message the chapter desk if you can help."
+        }
+      ]
+    }
+  ]
+}

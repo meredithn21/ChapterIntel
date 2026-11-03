@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-15",
+  "ops": [
+    {
+      "op": "addNewsletter",
+      "chapter": "wichita",
+      "periodLabel": "November 2026",
+      "content": "In this edition of The Wichita Scoop: winter menu planning. For November 2026, our Wichita editorial team shares a practical update on winter menu planning. Discuss small seasonal menus, ingredient sourcing and how to explain limited-run flavors to guests. Our recap revisits a fictional peer discussion about service routines and the value of clear written guidance. Members are invited to contribute a short shop-floor lesson for the next issue. Next step: outline one question you would like fellow members to explore at a future roundtable."
+    },
+    {
+      "op": "addEvent",
+      "chapter": "wichita",
+      "event": {
+        "date": "2026-12-17",
+        "title": "Wichita: Year-end gathering",
+        "time": "6:00–7:30 p.m.",
+        "timezone": "Chapter local time",
+        "format": "In person",
+        "location": "Wichita community meeting room",
+        "description": "Celebrate the year with a relaxed evening of peer introductions and a look ahead at next season's chapter sessions. This educational event illustrates a local chapter program; no registration is collected."
+      }
+    },
+    {
+      "op": "addFeed",
+      "chapter": "wichita",
+      "items": [
+        {
+          "time": "10:30 a.m.",
+          "text": "Setup crew needed 4:45 p.m. Wednesday for the session. Message the chapter desk if you can help."
+        }
+      ]
+    },
+    {
+      "op": "addFeed",
+      "chapter": "newark",
+      "items": [
+        {
+          "time": "8:50 a.m.",
+          "text": "Seasonal flavor lab is Wed, Nov 18. Bring one flavor idea to test."
+        },
+        {
+          "time": "1:15 p.m.",
+          "text": "Welcome to our newest members! Say hello at Tuesday's mentoring session."
+        }
+      ]
+    },
+    {
+      "op": "removeLeader",
+      "chapter": "buffalo",
+      "name": "Priya Shah"
+    },
+    {
+      "op": "addEvent",
+      "chapter": "buffalo",
+      "event": {
+        "date": "2027-01-12",
+        "title": "Buffalo: Welcoming every guest (rescheduled)",
+        "time": "10:00–11:30 a.m.",
+        "timezone": "Chapter local time",
+        "format": "Hybrid",
+        "location": "Buffalo community meeting room",
+        "description": "A rescheduled session on clear allergen conversations and accessible menu descriptions. Leave with a draft service checklist. This educational event illustrates a local chapter program; no registration is collected."
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-29",
+  "ops": [
+    {
+      "op": "addFeed",
+      "chapter": "newark",
+      "items": [
+        {
+          "time": "11:40 a.m.",
+          "text": "Reminder: Newark: Community freezer pantry is Tue, Dec 1, 5:30 p.m."
+        }
+      ]
+    }
+  ]
+}
