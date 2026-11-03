@@ -27,6 +27,6 @@ for(const op of upd.ops){const c=ch(op.chapter);
   case 'setHolidayGreeting':{c.holidayGreeting=op.text;log.push(`${c.id}: holiday greeting`);break}
   default:throw new Error(`unknown op ${op.op}`)}}
 const ids=new Set();for(const c of data.chapters)for(const l of [c.namedLeaders,c.unnamedPlaceholders,c.vacancies,c.events,c.newsletters,c.reports,c.feed??[]])for(const r of l){assert(!ids.has(r.id),`duplicate id ${r.id}`);ids.add(r.id)}
-data.snapshotDate=upd.date;applied.push(upd.date);
+assert(!JSON.stringify([data,prov]).includes('CANARY-'),'canary token would reach site data; refusing');data.snapshotDate=upd.date;applied.push(upd.date);
 console.log(`${dry?'[dry run] ':''}${upd.date}: ${log.length} change(s)\n  `+log.join('\n  '));
 if(!dry){fs.writeFileSync('data/chapters.json',JSON.stringify(data,null,2));fs.writeFileSync('data/provenance.json',JSON.stringify(prov,null,2))}

@@ -14,4 +14,5 @@ assert.deepEqual(['madison','north-dakota','northern-vermont'].map(i=>get(i).nam
 // it may only move forward and may not be later than the real date (UTC) when validated.
 assert(snapshotDate<=new Date().toISOString().slice(0,10),'snapshotDate is later than today');
 try{const prev=JSON.parse(execSync('git show HEAD:data/chapters.json',{stdio:['ignore','pipe','ignore']}).toString()).snapshotDate;assert(snapshotDate>=prev,`snapshotDate moved backward (${prev} -> ${snapshotDate})`)}catch(e){if(e.name==='AssertionError')throw e}
+assert(!JSON.stringify(chapters).includes('CANARY-'),'canary token found in site data');
 console.log('Validated all 10 chapter inventories, exact event dates, IDs, missing-state distinctions, and reporting exceptions.');
